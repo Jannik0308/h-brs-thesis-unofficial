@@ -8,7 +8,7 @@
   below: below,
   text(size: size, weight: "bold")[
     #if it.numbering != none {
-      numbering("1.1", ..counter(heading).at(it.location()))
+      numbering(it.numbering, ..counter(heading).at(it.location()))
       h(0.5em)
     }
     #it.body
